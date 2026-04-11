@@ -63,20 +63,18 @@ export default function Hero() {
 
         <motion.div
           {...fadeUp(0.4)}
-          className="liquid-glass rounded-full p-2 max-w-lg mx-auto flex items-center"
+          className="flex justify-center"
         >
-          <input
-            type="email"
-            placeholder="Enter your email"
-            className="flex-1 bg-transparent border-none outline-none px-6 text-foreground placeholder:text-muted-foreground/50"
-          />
-          <motion.button
+          <motion.a
+            href="https://wa.me/5573988027104"
+            target="_blank"
+            rel="noopener noreferrer"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
-            className="bg-foreground text-background font-bold rounded-full px-8 py-3 text-sm tracking-wider"
+            className="bg-foreground text-background font-bold rounded-full px-12 py-4 text-sm tracking-wider inline-block"
           >
-            SUBSCRIBE
-          </motion.button>
+            SUBSCRIBE VIA WHATSAPP
+          </motion.a>
         </motion.div>
       </div>
     </section>

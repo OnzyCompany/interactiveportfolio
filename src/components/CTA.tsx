@@ -55,20 +55,26 @@ export default function CTA() {
         </motion.p>
 
         <motion.div {...fadeUp(0.4)} className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <motion.button
+          <motion.a
+            href="https://wa.me/5573988027104"
+            target="_blank"
+            rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-foreground text-background font-bold rounded-lg px-8 py-3.5 w-full sm:w-auto"
+            className="bg-foreground text-background font-bold rounded-lg px-8 py-3.5 w-full sm:w-auto inline-block"
           >
             Subscribe Now
-          </motion.button>
-          <motion.button
+          </motion.a>
+          <motion.a
+            href="https://wa.me/5573988027104"
+            target="_blank"
+            rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="liquid-glass font-bold rounded-lg px-8 py-3.5 w-full sm:w-auto text-foreground"
+            className="liquid-glass font-bold rounded-lg px-8 py-3.5 w-full sm:w-auto text-foreground inline-block"
           >
             Start Writing
-          </motion.button>
+          </motion.a>
         </motion.div>
       </div>
     </section>
